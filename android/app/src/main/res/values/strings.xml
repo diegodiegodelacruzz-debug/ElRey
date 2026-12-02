@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ElRey</string>
+    <string name="title_activity_main">ElRey</string>
+    <string name="package_name">com.dc.digital.elrey</string>
+    <string name="custom_url_scheme">com.dc.digital.elrey</string>
+</resources>
