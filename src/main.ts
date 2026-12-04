@@ -141,9 +141,9 @@ app.innerHTML = `
         ${categories.map(c => `<button class="filter" data-category="${c.name}">${c.icon} ${c.name.toUpperCase()}</button>`).join('')}
       </div>
       <div class="category-grid" id="categoryGrid">
-        ${categories.map((c,i) => `
+        ${categories.map(c => `
           <article class="category-card" data-name="${c.name}">
-            <div class="category-top"><span>${c.icon}</span><small>EL REY · ${String(i+1).padStart(2,'0')}</small></div>
+            <div class="category-top"><span>${c.icon}</span></div>
             <h3>${c.name}</h3>
             <p>${c.intro}</p>
             <ul>${c.products.map(p => `<li>${p}</li>`).join('')}</ul>
@@ -163,23 +163,14 @@ app.innerHTML = `
         <p>Si tenés un almacén, fiambrería, rotisería, restaurante, bar, cafetería o emprendimiento gastronómico, en EL REY podés encontrar una amplia selección de productos para tu actividad.</p>
         <p>Quesos, fiambres, embutidos, panificados, lácteos, conservas, snacks y mucho más. Una propuesta pensada tanto para compras particulares como para quienes necesitan comprar en cantidad.</p>
         <div class="wholesale-points">
-          <div><b>01</b><span>VENTA MAYORISTA</span><small>Para comercios y emprendimientos.</small></div>
-          <div><b>02</b><span>GRAN VARIEDAD</span><small>Distintas categorías en un mismo lugar.</small></div>
-          <div><b>03</b><span>VENTA MINORISTA</span><small>También para tu hogar y tu familia.</small></div>
+          <div><span>VENTA MAYORISTA</span><small>Para comercios y emprendimientos.</small></div>
+          <div><span>GRAN VARIEDAD</span><small>Distintas categorías en un mismo lugar.</small></div>
+          <div><span>VENTA MINORISTA</span><small>También para tu hogar y tu familia.</small></div>
         </div>
         <p class="wholesale-call">TU NEGOCIO NECESITA BUENOS PRODUCTOS. ¡VENÍ A CONOCER EL REY!</p>
       </div>
     </section>
 
-    <section class="why section-pad">
-      <span class="eyebrow">ELEGIR EL REY</span>
-      <h2>¡MUCHAS RAZONES PARA <em>VOLVER!</em></h2>
-      <div class="reasons">
-        <article><span>🧀</span><h3>GRAN VARIEDAD</h3><p>Una amplia selección de quesos, fiambres, panificados, conservas, snacks y productos de almacén.</p></article>
-        <article><span>🛍️</span><h3>PARA CADA NECESIDAD</h3><p>Compras para tu hogar, reuniones, picadas, comidas familiares o para tu actividad comercial.</p></article>
-        <article><span>🤝</span><h3>MAYOR Y MENOR</h3><p>Una propuesta que contempla tanto al cliente particular como a comerciantes y emprendedores.</p></article>
-      </div>
-    </section>
 
     <section id="galeria" class="gallery-section section-pad">
       <div class="section-heading">
@@ -231,7 +222,7 @@ app.innerHTML = `
     <p>Famatina 3701 · Buenos Aires</p>
     <a href="https://www.instagram.com/elrey_oficial/" target="_blank" rel="noopener">@elrey_oficial</a>
     <small>© ${new Date().getFullYear()} EL REY · Todos los derechos reservados.</small>
-    <small class="made">Diseño y desarrollo · DC DIGITAL</small>
+    <small class="made">Diseño y desarrollo · <a href="https://instagram.com/ddelacruzdigital" target="_blank" rel="noopener noreferrer">DC DIGITAL</a></small>
   </footer>
 
   <div class="lightbox" id="lightbox" aria-hidden="true">
