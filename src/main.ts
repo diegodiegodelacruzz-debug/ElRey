@@ -191,9 +191,10 @@ app.innerHTML = `
 
     <section class="instagram-band">
       <span class="eyebrow">SEGUINOS EN REDES</span>
-      <h2>¡EL REY TAMBIÉN ESTÁ EN <em>INSTAGRAM!</em></h2>
-      <p>Seguinos para conocer novedades, productos y todo lo que tenemos para ofrecerte.</p>
-      <a class="gold-button" href="https://www.instagram.com/elrey_oficial/" target="_blank" rel="noopener">📷 SEGUINOS EN @ELREY_OFICIAL</a>
+      <h2>¡EL REY TAMBIÉN ESTÁ EN <em>REDES SOCIALES!</em></h2>
+      <p>Seguinos en Instagram y Facebook para conocer novedades, productos, promociones y todo lo que tenemos para ofrecerte.</p>
+      <a class="gold-button" href="https://www.instagram.com/elrey_oficial/" target="_blank" rel="noopener">📷 INSTAGRAM @ELREY_OFICIAL</a>
+      <a class="gold-button" href="https://www.facebook.com/share/1FXn6XHzHx/" target="_blank" rel="noopener">📘 SEGUINOS EN FACEBOOK</a>
     </section>
 
     <section id="ubicacion" class="location-section section-pad">
@@ -221,6 +222,7 @@ app.innerHTML = `
     <div class="footer-line"></div>
     <p>Famatina 3701 · Buenos Aires</p>
     <a href="https://www.instagram.com/elrey_oficial/" target="_blank" rel="noopener">@elrey_oficial</a>
+    <a href="https://www.facebook.com/share/1FXn6XHzHx/" target="_blank" rel="noopener">Facebook · Fiambrería EL REY</a>
     <small>© ${new Date().getFullYear()} EL REY · Todos los derechos reservados.</small>
     <small class="made">Diseño y desarrollo · <a href="https://instagram.com/ddelacruzdigital" target="_blank" rel="noopener noreferrer">DC DIGITAL</a></small>
   </footer>
