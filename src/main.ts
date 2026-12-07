@@ -206,7 +206,7 @@ app.innerHTML = `
       </div>
       <div class="hours">
         <h3>HORARIOS DE ATENCIÓN</h3>
-        <p><span>Lunes a sábado</span><b>09:00 a 19:00 hs</b></p>
+        <p><span>Lunes a sábado</span><b>09:00 a 20:00 hs</b></p>
         <p><span>Feriados</span><b>09:00 a 14:00 hs</b></p>
         <p><span>Domingos</span><b class="closed">CERRADO</b></p>
       </div>
